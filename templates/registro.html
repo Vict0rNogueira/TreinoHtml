@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar</title>
+</head>
+<body>
+    <form>
+
+        <label for="Nome">Registre sua conta</label><br>
+        <input 
+        type="text"
+        name="Nome"
+        id="Nome"
+        placeholder="Digite seu nome:"
+        >
+        <input type="email" name="email" placeholder="Insira seu email:">
+        <input type="password" placeholder="Insira sua senha:">
+        <input type="number" min="0" max="150"
+        placeholder="Insira sua idade:"><br>
+        <p>Sexo</p>
+        <label for="M">M</label>
+        <input type="radio" name="genero" id="M"><br>
+        <label for="F">F</label>
+        <input type="radio" name="genero" id="F"><br>
+        <label for="Outro">Outro</label>
+        <input type="radio" name="genero" id="Outro">
+        <p>Funcionario?</p>
+        <input type="checkbox">
+        <button>Enviar</button>
+    </form>
+</body>
+</html>
